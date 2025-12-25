@@ -1,0 +1,1 @@
+Wallet is an app that scans the cridet card using NFC and after that it create a mimic of the card so it can be used like Apple pay of Google pay, in the unspupported countries.
